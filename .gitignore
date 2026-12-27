@@ -1,0 +1,21 @@
+
+# Ambienti e cache Python
+.venv/
+__pycache__/
+*.pyc
+.python_packages/
+ 
+# Segreti e configurazioni locali
+local.settings.json
+.env
+*.env
+ 
+# Documenti e file di prova
+*.pdf
+carico/
+prova*.txt
+ 
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db

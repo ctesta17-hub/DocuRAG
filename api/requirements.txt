@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+azure-cosmos
+azure-identity
+azure-storage-blob
+openai
