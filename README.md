@@ -36,10 +36,9 @@ api/             API FastAPI e interfaccia web (Dockerfile, main.py, static/)
 worker/          worker di ingestion (Dockerfile, worker.py)
 ingestion-func/  Azure Function attivata da Event Grid
 scripts/         creazione dei container Cosmos DB e script di test
-docs/            diagrammi e screenshot
 ```
 
-## Come si ricrea l'ambiente (sintesi)
+## Come si ricrea l'ambiente
 
 1. Creare resource group, storage (container `documenti`), Service Bus (coda `ingestion-jobs`), Cosmos DB (database `docurag`), risorsa Foundry con i due modelli, Container Registry e Application Insights.
 2. Creare i container Cosmos DB con `scripts/init_cosmos.py` e `scripts/init_cache.py` (richiedono la variabile `COSMOS_KEY`).
