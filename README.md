@@ -2,7 +2,7 @@
 
 Piattaforma cloud-native su Microsoft Azure per interrogare documenti (`.txt`, `.pdf`) in linguaggio naturale, con risposte generate da un LLM e citazione delle fonti (RAG, Retrieval-Augmented Generation).
 
-Progetto per l'esame di Cloud Computing, UNISA.
+Progetto sviluppato per l'esame di Cloud Computing presso UNISA.
 
 ## Architettura
 
@@ -14,7 +14,7 @@ Due flussi che condividono lo stesso database vettoriale.
 2. Blob Storage emette l'evento `BlobCreated` verso **Event Grid**.
 3. Event Grid richiama una **Azure Function** che accoda un job su **Service Bus**.
 4. Il **worker** (Container Apps) legge la coda, estrae il testo, lo divide in chunk e calcola gli embedding con **Microsoft Foundry**.
-5. Testo e vettori sono salvati in **Cosmos DB for NoSQL** (ricerca vettoriale).
+5. Testo e vettori sono salvati in **Cosmos DB for NoSQL** (per utilizzare la ricerca vettoriale).
 6. **KEDA** scala il worker da 0 a 5 repliche in base ai messaggi in coda.
 
 **Query (sincrono)**
